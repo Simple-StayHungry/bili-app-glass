@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.log
+*.lock
+*.tmp
+tag_cache.json
+.relaunch
+.restart
+.DS_Store
